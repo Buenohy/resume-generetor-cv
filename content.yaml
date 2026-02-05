@@ -29,8 +29,7 @@ meta_ats:
   type: 'Text/PDF'
   notes: 'Optimized for ATS systems.'
 
-summary: >
-  Software Engineer enthusiastic about driving impact at Google. Proactive and growth-focused Junior Front-End Developer with solid hands-on experience developing web applications using JavaScript, CSS, HTML, and the React ecosystem. I have experience in projects that demonstrate the creation of responsive, high-performance interfaces. I have solid experience in React and a strong interest and ability to quickly learn Angular. I'm seeking an opportunity to apply my skills, collaborate with a team, and grow in an environment that values professional development.
+summary: Software Engineer enthusiastic about driving impact at Google. Proactive and growth-focused Junior Front-End Developer with solid hands-on experience developing web applications using JavaScript, CSS, HTML, and the React ecosystem. I have experience in projects that demonstrate the creation of responsive, high-performance interfaces. I have solid experience in React and a strong interest and ability to quickly learn Angular. I'm seeking an opportunity to apply my skills, collaborate with a team, and grow in an environment that values professional development.
 
 skills_list:
   - 'React | Next.js | TypeScript | JavaScript | Node.js | Express | Git | HTML | CSS | Sass | Tailwind CSS'
